@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2027，AI 加速 10 倍</title>
+<style>/*FONT*/
+*{box-sizing:border-box;margin:0}html,body{height:100%;background:#000;overflow:hidden}
+#stage{position:fixed;inset:0;margin:auto;width:min(100vw,177.778vh);height:min(100vh,56.25vw);container-type:size;overflow:hidden;background:#000}
+#c{width:100%;height:100%;display:block}
+.tx{position:absolute;pointer-events:none;white-space:nowrap;line-height:1.24;font-size:5cqw;font-family:"Helvetica Neue",Arial,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;font-weight:600}
+.tx b{display:inline-block;overflow:hidden;font-weight:inherit;vertical-align:top;padding:.06em 0}.tx i{display:inline-block;font-style:normal;transform-origin:50% 60%;will-change:transform}.tx em{font-style:normal}
+.vis b{overflow:visible}.serif{font-family:"SHS","Songti SC","SimSun",serif;font-weight:900}.mid{font-weight:500}.c{transform:translateX(-50%);text-align:center}.r{text-align:right;transform:translateX(-100%)}
+.ink{color:#17130f}.ink em{color:#c5301b}.film{color:#f4efe2;text-shadow:0 0 .5em rgba(0,0,0,.8)}.pos{color:#111}.lan{color:#fff3df;text-shadow:0 0 .7em rgba(20,8,30,.8)}.lan em{color:#ffc25a}
+.flu{color:#fff;text-shadow:0 .03em .5em rgba(0,0,0,.55)}.rec{color:#111;mix-blend-mode:normal}.bio{color:#3b1030}.bio em{color:#d8303f}.chr{color:#12041f}.rna{color:#0f2f36}.rna em{color:#d9480f}.cel{color:#eafcff;text-shadow:0 0 .5em #000}.cel em{color:#ffbf47}.day{color:#fff;text-shadow:0 0 .5em rgba(0,0,0,.6)}.day em{color:#ffc56b}.ear{color:#fff;text-shadow:0 0 .6em rgba(0,0,0,.7)}.ear em{color:#ffc56b}
+.tx.hot em{color:#ff4a2c}.ear{text-shadow:0 0 .35em rgba(0,0,0,.75),0 0 .08em rgba(0,0,0,.5)!important}.s{font-size:2.1cqw;font-weight:400}.m{font-size:2.9cqw;font-weight:500}.xs{font-size:1.15cqw;font-weight:400;opacity:.8}.l{font-size:6.6cqw}.xl{font-size:9cqw}
+#era{position:absolute;right:3.2%;bottom:3.4%;font:500 1.2cqw "SHS","Songti SC",serif;letter-spacing:.16em;color:#fff;text-shadow:0 0 .4em #000,0 0 .15em #000;pointer-events:none}#era.k{color:#17130f;text-shadow:none}
+#era.top{bottom:auto;top:1.6%}#era.up{bottom:auto;top:12.5%;right:auto;left:2%}#seek{position:absolute;left:0;right:0;bottom:0;height:14px;cursor:pointer;opacity:0;transition:opacity .3s}body.on #seek{opacity:1}body.idle #seek{opacity:0}#seek:before{content:"";position:absolute;inset:auto 0 0;height:3px;background:#8886}#bar{position:absolute;left:0;bottom:0;height:3px;width:0;background:#ff4b2b;pointer-events:none}
+body.idle.on{cursor:none}
+#cover{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:2.2cqw;background:#f3ecdd;color:#17130f;font-family:"SHS","Songti SC",serif;transition:opacity .6s;z-index:3}
+body.on #cover{opacity:0;pointer-events:none}#go{all:unset;cursor:pointer;width:9cqw;height:9cqw;border-radius:50%;background:#c5301b;display:grid;place-items:center;transition:transform .3s}#go:hover{transform:scale(1.08)}#go:focus-visible{outline:3px solid #17130f;outline-offset:5px}#go:before{content:"";border:solid transparent;border-width:1.5cqw 0 1.5cqw 2.4cqw;border-left-color:#f3ecdd;margin-left:.6cqw}
+#cover p{font-size:1.5cqw;font-weight:500}#load{width:14cqw;height:2px;background:#17130f22}#load i{display:block;height:100%;width:0;background:#c5301b}body.ready #load{visibility:hidden}body:not(.ready) #go{opacity:.25;pointer-events:none}
+</style></head><body><div id="stage"><canvas id="c"></canvas><div id="era"></div><div id="cover"><button id="go" aria-label="开始播放"></button><p>2027，AI 加速 10 倍</p><p style="font-size:1.1cqw;opacity:.6">点一下开始，会有声音　空格暂停　←→ 换幕　F 全屏</p><div id="load"><i></i></div></div><div id="seek"></div><div id="bar"></div></div>
+<audio id="au" preload="auto" src="/*AUDIO*/"></audio>
+<script>/*JS*/</script></body></html>

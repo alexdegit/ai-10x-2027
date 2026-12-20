@@ -1,0 +1,7 @@
+.DS_Store
+.venv/
+node_modules/
+__pycache__/
+*.mp4
+build/*
+!build/score.m4a
